@@ -6,6 +6,10 @@
 
 `npm ci` installe les dépendances verrouillées, `npm test` exécute les tests Jest et Supertest, et `npm start` démarre Express. La racine renvoie le message JSON et `/health` renvoie `OK`.
 
+![Vérification de la syntaxe et tests de l’API dans le terminal intégré de VS Code](captures/06-terminal.png)
+
+`node --check app.js` valide la syntaxe. `npm test` confirme les deux résultats attendus pour `GET /` et `GET /health`.
+
 ## Construire, tester et simuler le déploiement
 
 | Job | Rôle |
